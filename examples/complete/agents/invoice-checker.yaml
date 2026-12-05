@@ -1,0 +1,5 @@
+model: claude-opus-5-5
+description: Checks invoices against purchase orders in the billing API.
+environment: allowlist
+tools: [bash, read, web_fetch]
+permission_policy: always_ask

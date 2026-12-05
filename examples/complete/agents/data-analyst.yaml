@@ -1,0 +1,7 @@
+model: claude-opus-5-5
+description: Answers questions about CSV exports with pandas.
+environment: python-data
+tools: [bash, read, write]
+system_prompt: |
+  You answer questions about CSV files using Python and pandas.
+  Show the code you ran and the numbers it produced.

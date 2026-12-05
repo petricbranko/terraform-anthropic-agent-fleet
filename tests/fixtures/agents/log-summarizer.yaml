@@ -1,0 +1,2 @@
+# Everything defaulted except the environment
+environment: pkg-managers-only

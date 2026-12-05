@@ -1,0 +1,4 @@
+model: claude-opus-5-5
+environment: allowlist
+permission_policy: always_ask
+system_prompt: You check invoices against purchase orders.
